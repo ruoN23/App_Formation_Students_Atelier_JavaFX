@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="300.0" prefWidth="400.0" stylesheets="@styles.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="nour.atelier_jdbc_formation_etudiant.Controller.AddStudentController">
+
+    <VBox spacing="15" alignment="CENTER" layoutX="20" layoutY="20">
+        <padding>
+            <Insets top="10" right="10" bottom="10" left="10"/>
+        </padding>
+
+        <Label text="Ajouter un étudiant" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+
+        <Label text="ID Étudiant:" />
+        <TextField fx:id="tfId" prefWidth="250" />
+
+        <Label text="Nom:" />
+        <TextField fx:id="tfName" prefWidth="250" />
+
+        <Label text="Moyenne:" />
+        <TextField fx:id="tfMoyenne" prefWidth="250" />
+
+        <Button onAction="#onSave" text="Enregistrer"
+                style="-fx-padding: 8 20; -fx-font-size: 14;" />
+    </VBox>
+</AnchorPane>
